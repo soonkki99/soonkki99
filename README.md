@@ -1,4 +1,6 @@
 ## Hi there 👋
+## Hi my name is Asia, a newcomer to this industry. 
+🌱 I’m currently learning and hopefully wish to expand my page.
 
 <!--
 **soonkki99/soonkki99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
